@@ -1,2 +1,2 @@
-{"name":"GarageX","short_name":"GarageX","start_url":"./","display":"standalone","background_color":"#141318","theme_color":"#0066b8",
+{"name":"GarageX","short_name":"GarageX","start_url":"./","display":"standalone","background_color":"#141318","theme_color":"#141318",
 "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
