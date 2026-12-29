@@ -50,25 +50,14 @@ header .act{display:flex;flex-direction:column;align-items:center;padding:0;font
 .cal input{position:absolute;inset:0;margin:0;opacity:0;cursor:pointer}
 input:disabled{opacity:.35}
 
-/* Paleta od bazy #7926ff */
-:root{--base:#7926ff;--accent:#F2AF24;--light:#804FCF;--dark:#2E0F61}
-body{background:var(--dark);color:#fff}
-header{background:var(--base)}
-.card,.hero{background:var(--light)}
-h3,small,label{color:#fff}
-input,select{background:var(--dark);border-color:var(--light);color:#fff}
-.tag{background:#fff;color:var(--dark)}
-.tag.bad{background:#ffb4ab}
-.bar div{background:var(--dark)}
-.bar i{background:#fff!important}
-/* akcent: tylko elementy klikalne */
-header .act,header button,.tabs button,.x{color:var(--accent)}
-.tabs .on{border-color:var(--accent)}
-.btn,.quick button,.quick button:nth-child(-n+2){background:var(--accent);color:var(--dark)}
-.btn.alt{background:var(--accent)}
+/* Wstawki w kolorze #7926ff */
+header{background:linear-gradient(90deg,#5a14d6,#7926ff 55%,#9d5cff)}
+h3,.tabs button{color:#c3a6ff}
+.tabs .on{border-color:#7926ff}
+.btn,.quick button:nth-child(-n+2){background:#7926ff;color:#fff}
+.btn.alt{background:#484459}
 .btn.danger{background:#ffb4ab;color:#690005}
-.car,.cal{border:2px solid var(--accent)}
-.x{background:var(--dark);border-radius:8px;padding:4px 10px}
-input[type=checkbox]{accent-color:var(--accent)}
-input[type=file]::file-selector-button{background:var(--accent);color:var(--dark);border:0;border-radius:8px;padding:6px 10px}
-select{border-color:var(--accent)}
+.hero{background:linear-gradient(135deg,#3f1a85,#241c3a)}
+.bar i{background:#9d5cff!important}
+input:focus,select:focus{outline:2px solid #7926ff}
+input[type=checkbox]{accent-color:#7926ff}
